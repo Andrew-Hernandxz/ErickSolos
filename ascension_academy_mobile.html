@@ -1,3 +1,4 @@
+<!-- BUILD 2026.08.21-1 · mobile -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,16 +6,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>The Ascension Blueprint — Ascension Academy</title>
 <meta name="description" content="Every protocol, step by step, on camera — featuring the Elite Debloat Method. Instant access for $39. Built by Erick Solos.">
+<meta name="build" content="2026.08.21-1-mobile">
 <meta name="theme-color" content="#07070a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307070a'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%23d4b87a' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://ericksolo.vercel.app/">
+<meta property="og:site_name" content="Ascension Academy">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="The Ascension Blueprint — Ascension Academy">
 <meta property="og:description" content="Every protocol, step by step, on camera — featuring the Elite Debloat Method. Instant access for $39.">
-<meta property="og:image" content="/og.jpg">
+<meta property="og:image" content="https://ericksolo.vercel.app/og.jpg">
+<meta property="og:image:secure_url" content="https://ericksolo.vercel.app/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Ascension Blueprint by Erick Solos">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Ascension Blueprint — Ascension Academy">
 <meta name="twitter:description" content="Every protocol, step by step, on camera — featuring the Elite Debloat Method. Instant access for $39.">
-<meta name="twitter:image" content="/og.jpg">
+<meta name="twitter:image" content="https://ericksolo.vercel.app/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
 <style>
@@ -603,6 +613,17 @@ body.loaded .phero-info[data-stagger]>*{opacity:1;transform:none;filter:blur(0)}
 .wbtn.wb-n{background:transparent;border:1px solid rgba(255,255,255,.25);color:var(--t1)}
 .wbtn.wb-n:hover{border-color:var(--g);color:var(--g);background:rgba(194,164,106,.06)}
 
+
+/* ════ LOAD SEQUENCE — locked uniform across desktop & mobile ════ */
+#curtain{background:var(--bg)}
+/* identical panel geometry regardless of viewport width */
+.cur-panels i{animation-duration:.8s!important;animation-delay:calc(1.35s + var(--p)*.055s)!important}
+/* wordmark scales proportionally so it reads the same size on every screen */
+.cur-word b{font-size:clamp(1.75rem,4.6vw,2.9rem)!important;letter-spacing:.26em!important}
+.cur-rule{width:clamp(200px,34vw,320px)!important}
+/* hero resolves the same way behind the panels on both builds */
+body.loaded .phero-card{transition-delay:.15s}
+
 </style>
 <script async defer src="https://js.whop.com/static/checkout/loader.js"></script>
 </head>
@@ -1156,5 +1177,6 @@ window.AA = { metaPixelId:'', ga4Id:'', debug:false };
   }
 })();
 </script>
+<script>console.log('%cAscension Academy%c  build 2026.08.21-1 · mobile','color:#d4b87a;font-weight:700','color:#888');</script>
 </body>
 </html>
